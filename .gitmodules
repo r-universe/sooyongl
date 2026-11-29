@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "EmStanS"]
+	path = EmStanS
+	url = https://github.com/sooyongl/emstans
 [submodule "GRShiny"]
 	path = GRShiny
 	url = https://github.com/sooyongl/grshiny
